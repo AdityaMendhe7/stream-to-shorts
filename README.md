@@ -2,9 +2,9 @@
 
 Local-first Python tools that find promising gameplay moments and render vertical clips for YouTube Shorts and Instagram Reels.
 
-![Demo GIF placeholder — add docs/demo.gif](docs/demo.gif)
+## Demo Video Link
 
-## Quick start
+**Demo:** [Watch a published Short created with Stream to Shorts](https://youtube.com/shorts/Qtgd7jP7Dus)
 
 ### Prerequisites
 
