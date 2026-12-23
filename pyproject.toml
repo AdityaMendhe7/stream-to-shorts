@@ -25,6 +25,7 @@ py-modules = ["clipper", "live", "youtube_upload", "evaluate", "preview"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 addopts = "-ra"
 
 [tool.ruff]
